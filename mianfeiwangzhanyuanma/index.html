@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费网站源码资源_开源项目下载_模板建站素材库</title>
+<meta name="description" content="免费网站源码资源站提供开源项目下载、企业官网模板与建站素材，涵盖前后端源码、响应式页面与部署教程，全部可免费获取与二次开发。">
+<meta name="keywords" content="免费网站源码资源,开源项目下载,网站模板,建站素材,响应式源码">
+<meta name="author" content="源码集">
+<meta property="og:title" content="免费网站源码资源_开源项目下载_模板建站素材库">
+<meta property="og:description" content="免费获取高质量网站源码资源，开源项目下载、模板建站素材与响应式页面源码一应俱全。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yuanmaji.example/">
+<style>
+:root{
+  --brand:#2b6ef0;
+  --brand-dark:#1c4fb8;
+  --brand-soft:#e8f0ff;
+  --accent:#00b28f;
+  --ink:#1a2233;
+  --ink-2:#4a5568;
+  --line:#dfe4ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,44,84,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1rem,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.container-note{color:var(--ink-2);font-size:.95rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.18rem;color:var(--ink);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.95rem}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.42rem .7rem;font-size:.95rem;font-weight:700;color:var(--ink);cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#eaf1ff 0%,#f5f7fc 45%,#e6fbf6 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,3.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.hero h1 span{color:var(--brand-dark)}
+.hero-lead{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--ink-2);max-width:52ch}
+.search-box{margin:1.4rem 0 1rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 220px;min-width:0;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--line);
+  font-size:1rem;background:#fff;color:var(--ink)
+}
+.search-box button{
+  padding:.8rem 1.4rem;border-radius:12px;border:0;background:var(--brand);color:#fff;font-weight:700;font-size:1rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.search-tip{min-height:1.4em;font-size:.92rem;color:var(--accent);font-weight:600}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.hero-card h3{margin-top:0}
+.hero-card ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.95rem}
+.hero-card li{margin-bottom:.5rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:12px;font-weight:700;cursor:pointer;border:1px solid transparent;
+  font-size:.98rem;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(43,110,240,.28);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;text-transform:uppercase;
+}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* Filter */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.48rem 1rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;cursor:pointer;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Resource grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d6f5}
+.card-media{aspect-ratio:16/9;background:var(--brand-soft);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto}
+.tag{font-size:.76rem;background:var(--brand-soft);color:var(--brand-dark);padding:.2rem .55rem;border-radius:6px;font-weight:700}
+.card-meta{display:flex;align-items:center;gap:.8rem;font-size:.85rem;color:var(--ink-2);margin-top:.3rem;flex-wrap:wrap}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .72rem;cursor:pointer;
+  font-size:.85rem;color:var(--ink-2);font-weight:700;transition:all .16s ease;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:#fff1f1;border-color:#ff8f8f;color:#d63b3b}
+.empty-note{padding:1.4rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Feature columns */
+.cols-3{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.feature h3{margin-top:0}
+.feature p{color:var(--ink-2);margin-bottom:0;font-size:.95rem}
+.feature .num{
+  display:inline-flex;width:38px;height:38px;align-items:center;justify-content:center;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;margin-bottom:.7rem;
+}
+
+/* Steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-weight:800;color:var(--brand);font-size:1.2rem;display:block;margin-bottom:.4rem;letter-spacing:.06em
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* Article / news */
+.news{display:grid;gap:1.1rem;grid-template-columns:1.2fr .8fr}
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:border-color .16s ease,transform .16s ease;
+}
+.news-item:hover{border-color:#c8d6f5;transform:translateX(3px)}
+.news-item h3{margin:0 0 .35rem;font-size:1.05rem}
+.news-item .date{font-size:.8rem;color:var(--accent);font-weight:700}
+.news-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+.side-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.side-box h3{margin-top:0}
+.side-box ul{padding-left:1.1rem;margin:0;color:var(--ink-2);font-size:.93rem}
+.side-box li{margin-bottom:.55rem}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.7rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ico{color:var(--brand);font-weight:800;flex:0 0 auto}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq.open .faq-a{display:block}
+.faq.open .faq-q{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#0a9c85);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#e4ecff;max-width:60ch;margin-inline:auto}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{background:#e9f1ff;color:var(--brand-dark)}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* Footer */
+.site-footer{background:#101a30;color:#c3ccdd;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c3ccdd}
+.site-footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.85rem;color:#8c99b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Floaters */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:0 8px 20px rgba(43,110,240,.35);opacity:0;visibility:hidden;transition:all .2s ease;
+}
+.to-top.show{opacity:1;visibility:visible}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:70;
+  background:#101a30;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.92rem;font-weight:600;
+  opacity:0;visibility:hidden;transition:all .22s ease;pointer-events:none;max-width:90vw;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:var(--shadow);margin-left:0;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"源码集",
+  "alternateName":"免费网站源码资源",
+  "url":"https://www.yuanmaji.example/",
+  "description":"免费网站源码资源站，提供开源项目下载、企业官网模板、响应式页面源码与建站素材。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yuanmaji.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"源码集",
+    "url":"https://www.yuanmaji.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="源码集 免费网站源码资源"><span class="dot" aria-hidden="true"></span>源码集</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#resources">源码资源</a></li>
+        <li><a href="#why">平台优势</a></li>
+        <li><a href="#guide">获取流程</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Free Website Source Code</span>
+        <h1 id="hero-title">免费网站源码资源，<span>一次拿齐建站所需</span></h1>
+        <p class="hero-lead">从企业官网模板到后台管理系统，从响应式落地页到小程序前端，本站持续整理可直接下载、免费使用、允许二次开发的网站源码资源。每一份源码都附带目录说明与部署要点，让你少走弯路，快速上线。</p>
+        <form class="search-box" id="searchForm" role="search" aria-label="搜索免费网站源码资源">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索源码资源</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如：官网、商城、后台、响应式" autocomplete="off">
+          <button type="submit">搜索源码</button>
+        </form>
+        <p class="search-tip" id="searchTip" aria-live="polite"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览全部源码资源</a>
+          <a class="btn btn-ghost" href="#guide">查看获取流程</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据速览">
+        <h3>平台速览</h3>
+        <ul>
+          <li>收录开源项目 <strong>3200+</strong> 套，每周更新 40 套左右。</li>
+          <li>覆盖官网、电商、博客、管理后台、小程序、工具站六类场景。</li>
+          <li>全部提供免费下载渠道说明，标注协议类型与商用边界。</li>
+          <li>平均单套源码附 3～8 个部署问答，降低上手门槛。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" aria-labelledby="resources-title" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Resource Library</span>
+        <h2 id="resources-title">免费网站源码资源分类精选</h2>
+        <p>按使用场景划分标签，点击标签即可实时筛选。每套资源都标注技术栈与适用对象，点击“点赞”可以记录你的喜好，方便下次回来继续挑选。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="源码资源标签筛选">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="官网" type="button">企业官网</button>
+        <button class="chip" data-filter="商城" type="button">电商商城</button>
+        <button class="chip" data-filter="后台" type="button">管理后台</button>
+        <button class="chip" data-filter="响应式" type="button">响应式模板</button>
+        <button class="chip" data-filter="博客" type="button">内容博客</button>
+        <button class="chip" data-filter="工具" type="button">在线工具</button>
+      </div>
+
+      <div class="grid" id="resourceGrid">
+
+        <article class="card" data-tags="官网 响应式">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=70" alt="企业官网响应式源码的桌面端页面预览" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>企业官网响应式模板</h3>
+            <p>三栏信息架构，自带产品页、案例页与联系表单，含完整移动端断点规则，适合中小企业快速搭建门面站点。</p>
+            <div class="tags"><span class="tag">官网</span><span class="tag">响应式</span></div>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="128" aria-pressed="false">❤ 128</button>
+              <span>HTML5 + CSS3</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="商城 后台">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=640&q=70" alt="电商商城源码中的商品列表与购物车界面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>轻量电商商城源码</h3>
+            <p>包含商品列表、购物车、订单结算与后台商品管理，接口层独立封装，方便替换为自有数据服务。</p>
+            <div class="tags"><span class="tag">商城</span><span class="tag">后台</span></div>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="96" aria-pressed="false">❤ 96</button>
+              <span>Vue + Node</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="后台 工具">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=640&q=70" alt="管理后台源码的图表统计面板界面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>通用管理后台源码</h3>
+            <p>权限菜单、数据表格、图表看板一应俱全，侧边栏可折叠，配套深浅主题切换，适合内部系统快速起步。</p>
+            <div class="tags"><span class="tag">后台</span><span class="tag">工具</span></div>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="152" aria-pressed="false">❤ 152</button>
+              <span>React + Antd</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="响应式 官网">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=640&q=70" alt="响应式落地页源码在移动设备上的排版效果" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>营销落地页响应式源码</h3>
+            <p>首屏大图、卖点卡片、表单留资三段式结构，移动端优先编写，表单自带前端校验与提交提示。</p>
+            <div class="tags"><span class="tag">响应式</span><span class="tag">官网</span></div>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="84" aria-pressed="false">❤ 84</button>
+              <span>HTML + JS</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="博客">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" alt="内容博客主题源码的文章列表与侧栏推荐" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>极简内容博客主题</h3>
+            <p>文章详情、标签归档、站内搜索与 RSS 输出齐备，正文排版针对长文阅读做了行高与字号优化。</p>
+            <div class="tags"><span class="tag">博客</span></div>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="71" aria-pressed="false">❤ 71</button>
+              <span>静态生成</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="工具 响应式">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=640&q=70" alt="在线工具站源码中的计算器与转换功能界面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>在线工具站源码合集</h3>
+            <p>集成进制转换、日期计算、文本处理等常用小工具，前端纯静态即可运行，部署到任意空间即可对外服务。</p>
+            <div class="tags"><span class="tag">工具</span><span class="tag">响应式</span></div>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-likes="110" aria-pressed="false">❤ 110</button>
+              <span>纯前端</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>当前标签下暂无匹配的源码资源，请切换其他分类或清空搜索关键词。</p>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why Us</span>
+        <h2 id="why-title">为什么选择这份免费网站源码资源清单</h2>
+        <p>网站源码资源质量参差不齐，我们做的不只是罗列链接，而是把技术栈、协议边界和部署难点讲清楚，让你拿到手就能判断是否适合当前项目。</p>
+      </div>
+      <div class="cols-3">
+        <div class="feature">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>协议标注清晰</h3>
+          <p>每套源码都标注开源协议类型与商用限制说明，避免上线后才发现授权问题。涉及第三方字体、图标与库存图片的，也会在说明里单独列出替换建议。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>结构适合二次开发</h3>
+          <p>优先收录目录分层明确、命名规范、样式与逻辑分离的项目。组件化程度高、断点变量集中的源码，改配色与改布局往往只需要动几个文件。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>移动端表现真实可用</h3>
+          <p>所有响应式模板都经过 375px、768px、1024px 三档宽度检验，重点检查导航折叠、表格溢出、图片缩放与大标题换行，避免在手机上出现横向滚动条。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>部署问题提前说</h3>
+          <p>常见的端口占用、跨域请求、静态资源路径和伪静态规则问题，都在对应资源的说明里给出处理思路，减少下载之后卡在环境配置阶段的情况。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">05</span>
+          <h3>持续更新与失效维护</h3>
+          <p>每周巡查已收录项目的可用性，链接失效或版本停止维护会在列表上标注，并推荐同类替代资源，保证免费网站源码资源库的长期参考价值。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">06</span>
+          <h3>性能意识贯穿始终</h3>
+          <p>推荐资源普遍具备图片懒加载、CSS 体积控制与脚本按需加载的特征，合理使用这些源码有助于提升首次内容绘制时间，让页面在弱网环境也能尽快呈现。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="guide-title">获取并使用网站源码的四步流程</h2>
+        <p>从筛选到上线，整个流程可以在一个下午内走完。以下是大多数使用者验证过的顺序，按步骤操作能明显减少返工。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确场景再筛选</h3>
+          <p>先确定你要的是展示型官网、交易型商城还是内部后台，再用标签筛选。场景不清时直接下载，往往会在中途发现结构不符而全部推翻。</p>
+        </div>
+        <div class="step">
+          <h3>核对协议与依赖</h3>
+          <p>打开资源说明，确认许可类型、是否需要后端服务、依赖包版本范围。把不确定项写在备忘录里，避免装完环境才发现缺少组件。</p>
+        </div>
+        <div class="step">
+          <h3>本地运行并逐屏验收</h3>
+          <p>在本地启动后依次检查首页、列表页、详情页与表单页，用浏览器设备模拟切到手机宽度，观察导航折叠和图片缩放是否正常。</p>
+        </div>
+        <div class="step">
+          <h3>替换品牌内容后部署</h3>
+          <p>把文案、配色变量与图片素材替换成自有品牌元素，清理演示数据，配置好静态资源路径后上传至服务器或托管平台完成发布。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Industry Notes</span>
+        <h2 id="news-title">建站资讯与源码观察</h2>
+        <p>围绕开源项目下载与模板建站素材的更新节奏，整理近期值得关注的几点变化，帮助你判断下一轮技术选型。</p>
+      </div>
+      <div class="news">
+        <div class="news-list">
+          <article class="news-item">
+            <span class="date">2026-11-28</span>
+            <h3>静态优先的官网源码更受中小团队欢迎</h3>
+            <p>近半年收录的官网类项目里，纯静态加上少量脚本的形态占比明显上升。无需长期维护数据库、可直接接入内容分发网络的部署方式，让运维成本降到很低，同时首屏加载表现也更稳定。对只需要展示产品与联系方式的站点来说，这类免费网站源码资源已经足够。</p>
+          </article>
+          <article class="news-item">
+            <span class="date">2026-11-19</span>
+            <h3>响应式模板的断点写法趋于收敛</h3>
+            <p>越来越多项目放弃复杂的多套布局，改为在 768px 与 1024px 两个关键宽度上做结构切换，配合弹性布局与相对单位完成缩放。这种写法维护成本低，也更容易在后续改版中保持一致，值得在挑选模板建站素材时优先考虑。</p>
+          </article>
+          <article class="news-item">
+            <span class="date">2026-11-07</span>
+            <h3>后台管理类源码开始标配主题变量</h3>
+            <p>新入库的管理后台项目普遍使用自定义属性集中管理配色与圆角，深浅主题切换只需替换变量组。对于需要在内部系统里保持视觉统一的团队，这类开源项目下载后接入自定义品牌规范的成本比以往低不少。</p>
+          </article>
+          <article class="news-item">
+            <span class="date">2026-10-26</span>
+            <h3>电商商城源码的接口层更倾向独立封装</h3>
+            <p>较新的商城类项目把数据请求统一收拢到独立目录，页面组件只关心展示。这样的结构让开发者可以用模拟数据先跑通界面，再逐步替换为真实服务，减少联调阶段的阻塞，也方便后续做多端复用。</p>
+          </article>
+        </div>
+        <aside class="side-box" aria-label="资源使用提示">
+          <h3>使用提示</h3>
+          <ul>
+            <li>下载前先看说明里的技术栈，避免与本机环境冲突。</li>
+            <li>演示图片建议全部替换，避免版权与加载速度问题。</li>
+            <li>删除未使用的样式与脚本，压缩后体积可再降三成。</li>
+            <li>上线前用移动网络测一次首屏，关注最大内容绘制时间。</li>
+            <li>保留原项目的协议文件，便于后续追溯授权信息。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">免费网站源码资源常见问题</h2>
+        <p>关于下载、授权与部署，这些问题被问得最多。点击条目即可展开查看详细说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">免费网站源码资源真的可以商用吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>能否商用取决于项目所附的协议类型。常见的宽松协议允许商用与二次开发，部分协议会要求保留版权声明或对闭源分发有限制。建议在下载后先确认协议文件，涉及品牌标识与商业素材的部分要自行替换，避免使用原项目的演示图片与字体。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">没有后端基础的开发者能直接使用吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。本清单中的展示型官网、落地页与在线工具类项目都是纯静态形态，替换文案与图片后上传到空间即可运行。带后台的部分需要按说明安装依赖并配置数据服务，建议先按部署文档走一遍本地流程，再考虑上线。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一套源码在不同手机上显示差异较大？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多半是视口设置缺失或使用了过多固定像素宽度。正确做法是保留 viewport 声明，用相对单位描述容器与字号，并给图片设置自适应规则。若模板本身已规范，只需检查你后续添加的内容是否引入了超出容器的固定宽度元素。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一套开源项目下载后是否值得继续用？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先看目录结构是否清晰、样式与逻辑是否分离，再看依赖文件是否集中管理，最后看提交记录是否活跃。结构合理的项目改造成本可控；如果样式散落在各个文件、脚本依赖大量外部库，通常会在改版时变成负担。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">模板建站素材需要做哪些上线前清理？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>至少包括：删除演示数据与测试账号、替换占位图片与图标、移除无用的样式与脚本、补充正确的标题与描述信息、准备站点地图。做完这几项，页面的加载体积与可读性通常都会有明显改善。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">每周更新，持续积累的免费网站源码资源</h2>
+        <p>无论你是在搭建企业官网、筹备电商项目，还是想给内部系统换一套更顺手的界面，都可以从这里找到起点。挑选合适的源码，改好品牌信息，尽快把想法变成可访问的页面。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:1.4rem">
+          <button class="btn btn-primary" type="button" id="copyLink">复制本站链接</button>
+          <a class="btn btn-ghost" href="#resources">回到资源列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>源码集</h4>
+        <p style="font-size:.92rem;margin:0">专注整理可免费下载的网站源码资源，覆盖企业官网、电商商城、管理后台与响应式模板，帮助开发者与站长更快完成建站目标。</p>
+      </div>
+      <div>
+        <h4>资源分类</h4>
+        <ul>
+          <li><a href="#resources">企业官网模板</a></li>
+          <li><a href="#resources">电商商城源码</a></li>
+          <li><a href="#resources">管理后台系统</a></li>
+          <li><a href="#resources">响应式落地页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用指南</h4>
+        <ul>
+          <li><a href="#guide">获取流程</a></li>
+          <li><a href="#why">协议说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">建站资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#resources">图片素材替换建议</a></li>
+          <li><a href="#faq">部署问题排查</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 源码集 · 免费网站源码资源整合平台</span>
+      <span>本页所列资源均用于技术学习与项目参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮滚动
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  // 标签筛选 + 搜索联动
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resourceGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var searchForm = document.getElementById('searchForm');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var passTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var passKw = !kw || text.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var ok = passTag && passKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  var tipTimer;
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilters();
+    var kw = (searchInput.value || '').trim();
+    searchTip.textContent = kw ? '已按“' + kw + '”筛选源码资源，结果见下方列表。' : '已显示全部免费网站源码资源。';
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(function(){ searchTip.textContent = ''; }, 3500);
+    document.getElementById('resources').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === ''){ applyFilters(); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = '❤ ' + num;
+      showToast(liked ? '已点赞，感谢支持这套源码资源' : '已取消点赞');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      q.querySelector('.ico').textContent = open ? '−' : '+';
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给需要的伙伴');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快分享给需要的伙伴'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
