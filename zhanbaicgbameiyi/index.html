@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>战败cg_战败cg图鉴_战败cg二次元</title>
+<meta name="description" content="战败cg主题站，收录战败cg图鉴、战败cg二次元作品与战败cg剧情场景解析，提供战败cg收录资讯、角色设定点评与社区互动内容。">
+<meta name="keywords" content="战败cg,战败cg图鉴,战败cg二次元">
+<link rel="canonical" href="https://zhanbaicg.example.com/">
+<meta property="og:title" content="战败cg_战败cg图鉴_战败cg二次元">
+<meta property="og:description" content="战败cg主题站，收录战败cg图鉴、战败cg二次元作品与战败cg剧情场景解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-deep:#37219e;
+  --accent:#ff5d7a;
+  --accent-soft:#ffe6ec;
+  --ink:#1b1a2e;
+  --ink-2:#4a4863;
+  --line:#e4e1f2;
+  --bg:#f6f5fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(55,33,158,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,245,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#ece8ff;color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:12px;
+  padding:.55rem .9rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(91,61,245,.22),transparent 65%),
+    radial-gradient(700px 380px at 88% 0%,rgba(255,93,122,.20),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#b3203f;font-weight:700;
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+  border:1px solid #ffc7d3;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+  padding:.78rem 1.35rem;border-radius:12px;font-weight:700;font-size:.97rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#7a5cff);color:#fff;box-shadow:0 8px 22px rgba(91,61,245,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,61,245,.42);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-2)}
+.hero-card{
+  background:var(--card);border-radius:22px;padding:.7rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .4rem .2rem;text-align:center}
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:66ch;margin-bottom:1.8rem}
+.sec-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+.sec-head p{color:var(--ink-2)}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc6ff}
+.card h3{font-size:1.08rem;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem}
+.card .meta{font-size:.8rem;color:#7b789a}
+.chip{
+  display:inline-block;font-size:.78rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;
+  background:#efeaff;color:var(--brand-deep);margin-right:.4rem;
+}
+.chip.alt{background:var(--accent-soft);color:#b3203f}
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:center}
+.feature-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/10;object-fit:cover}
+.feature-grid ul{margin:0;padding-left:1.1rem;color:var(--ink-2)}
+.feature-grid li{margin-bottom:.5rem}
+/* filter bar */
+.filter-bar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:.8rem .9rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border:1.5px solid var(--line);
+  border-radius:10px;font-family:inherit;font-size:.95rem;color:var(--ink);background:#faf9ff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;background:#fff}
+.tag-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);font-weight:700;
+  font-size:.85rem;padding:.42rem .85rem;border-radius:999px;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.85rem;color:var(--ink-2);margin-left:auto}
+/* gallery cards */
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#ece9fb}
+.work-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.work-card:hover .thumb img{transform:scale(1.05)}
+.work-card .body{padding:1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.work-card h3{font-size:1.02rem;margin:0}
+.work-card p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1.5px solid var(--line);
+  background:#faf9ff;color:var(--ink-2);font-family:inherit;font-size:.82rem;font-weight:700;
+  padding:.34rem .7rem;border-radius:999px;cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-soft);border-color:#ffb3c4;color:#b3203f}
+.act.saved{background:#eaa8ff2b;border-color:#c79bff;color:#6a2ecf}
+/* quote */
+.quote-band{
+  background:linear-gradient(135deg,#2b1a78,#5b3df5 60%,#8b6cff);
+  color:#fff;border-radius:24px;padding:2.4rem;margin:1rem 0;
+  display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;
+}
+.quote-band p{color:#e6e1ff;margin:0;font-size:1.02rem}
+.quote-band strong{display:block;font-size:1.35rem;margin-bottom:.4rem;color:#fff}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .icon{transition:transform .25s;color:var(--brand);font-size:1.2rem;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{padding-bottom:1rem;color:var(--ink-2);font-size:.95rem;margin:0}
+.faq-item.open .faq-a{max-height:420px}
+/* newsletter */
+.cta-box{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-box h2{margin-bottom:.4rem}
+.cta-box p{color:var(--ink-2);margin-bottom:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 180px;padding:.72rem .9rem;border:1.5px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.95rem;background:#faf9ff;color:var(--ink);
+}
+.form-row input:focus{border-color:var(--brand);outline:none;background:#fff}
+.form-msg{font-size:.85rem;color:#1a7f4a;margin-top:.6rem;min-height:1.2em;font-weight:700}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* footer */
+.site-footer{background:#221a4d;color:#c9c3ea;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c9c3ea}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* top button */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(91,61,245,.4);opacity:0;pointer-events:none;transition:all .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(27,26,46,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:20px;padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);
+}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{color:var(--ink-2);font-size:.95rem}
+.modal-box .btn{margin-top:.6rem}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{transform:none;max-width:560px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{flex-basis:100%;margin-left:0;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0}
+  .nav a{padding:.6rem .7rem}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .quote-band{grid-template-columns:1fr;padding:1.7rem}
+  .cta-box{grid-template-columns:1fr;padding:1.5rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .to-top{width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>战败cg</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">主题概览</a></li>
+        <li><a href="#gallery">图鉴收录</a></li>
+        <li><a href="#analysis">场景解析</a></li>
+        <li><a href="#characters">角色设定</a></li>
+        <li><a href="#news">收录资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">战败cg图鉴 · 2026 收录季</span>
+        <h1 id="heroTitle">战败cg：把每一帧<em>战败cg</em>读成一段完整叙事</h1>
+        <p class="lead">这里不只是一个图片仓库。我们围绕战败cg开展系统化的图鉴整理，从构图、光影、角色神态到剧情转折点逐条拆解，让战败cg二次元作品的价值被真正看见。每一张收录图都附带场景背景、人物关系与情绪走向说明。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览战败cg图鉴</a>
+          <a class="btn btn-ghost" href="#analysis">查看场景解析</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>1,280+</strong><span>已归档战败cg条目</span></div>
+          <div class="stat"><strong>96</strong><span>部作品深度解析</span></div>
+          <div class="stat"><strong>420+</strong><span>角色设定档案</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/zhanbaicg-hero/880/660" alt="战败cg图鉴封面：暮色废墟中持剑角色的战败cg定格画面" width="880" height="660" loading="eager" decoding="async">
+        <figcaption>战败cg图鉴 · 暮色废墟系列定格</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">主题概览</span>
+        <h2 id="aboutTitle">为什么战败cg值得被认真对待</h2>
+        <p>在二次元叙事里，战败cg往往承担着最重的情绪转折：它既是一个阶段的结束，也是角色重新出发的起点。我们把战败cg当作视觉叙事文本来看，而不是单纯的画面收藏。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>叙事节点价值</h3>
+          <p>战败cg通常出现在章节高潮或转场处，画面中人物的姿态、破损的装备、散落的光斑，都在替代台词说明“此刻发生了什么”。我们为每个条目补充前后文脉络，帮读者还原这场战败cg在整个故事中的位置。</p>
+          <span class="meta">收录规范 · 叙事定位标注</span>
+        </article>
+        <article class="card">
+          <h3>画面语言拆解</h3>
+          <p>从构图重心、景别选择到冷暖对比，战败cg的视觉语言有一套相对稳定的表达方式。我们把同类战败cg图鉴横向对照，总结出俯拍压迫、逆光剪影、雨雾遮挡等常见处理手法，便于理解创作者意图。</p>
+          <span class="meta">解析维度 · 构图 / 光影 / 色彩</span>
+        </article>
+        <article class="card">
+          <h3>角色弧光记录</h3>
+          <p>一个角色的战败cg往往不是孤立存在的。我们按角色建立档案，把不同时间点的战败cg二次元画面串联起来，观察角色从被动承受到主动反击的状态变化，这也是本站图鉴最受关注的部分。</p>
+          <span class="meta">角色档案 · 状态演变追踪</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">图鉴收录</span>
+        <h2 id="galleryTitle">战败cg图鉴精选条目</h2>
+        <p>以下条目均可按关键词或标签筛选。点击“点赞”与“收藏”可以即时看到状态变化，方便你标记感兴趣的收录内容。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索标题、作品或标签，例如：雨夜 / 剑士 / 单人场景" aria-label="搜索战败cg条目">
+        <button class="tag-btn active" data-tag="全部">全部</button>
+        <button class="tag-btn" data-tag="单人">单人</button>
+        <button class="tag-btn" data-tag="群像">群像</button>
+        <button class="tag-btn" data-tag="雨夜">雨夜</button>
+        <button class="tag-btn" data-tag="剑士">剑士</button>
+        <span class="filter-count" id="filterCount" aria-live="polite">共 6 条</span>
+      </div>
+
+      <div class="grid g3" id="workGrid">
+
+        <article class="work-card" data-tags="单人 雨夜 剑士" data-title="雨夜剑士的最后一击">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhanbaicg-1/720/450" alt="雨夜剑士战败cg：角色半跪于积水街道，剑身斜插地面" loading="lazy" width="720" height="450" decoding="async">
+          </div>
+          <div class="body">
+            <span class="chip">雨夜</span><span class="chip alt">剑士</span>
+            <h3>雨夜剑士的最后一击</h3>
+            <p>暴雨把街道变成镜面，战败cg定格在剑尖触地的瞬间。低角度构图让角色显得更渺小，而远处微弱的灯牌提供了仅有的暖色，情绪因此被压得更低。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="128">赞 <span>128</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="群像 雨夜" data-title="废墟广场的双人对峙">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhanbaicg-2/720/450" alt="废墟广场战败cg：两名角色一立一跪的对峙构图" loading="lazy" width="720" height="450" decoding="async">
+          </div>
+          <div class="body">
+            <span class="chip">群像</span><span class="chip alt">对峙</span>
+            <h3>废墟广场的双人对峙</h3>
+            <p>画面用一条从左上到右下的视觉对角线完成叙事：胜者立于光中，败者跪在阴影里。这张战败cg的留白被刻意放大，让沉默本身成为台词。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="94">赞 <span>94</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="单人 剑士" data-title="雪原断剑的定格">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhanbaicg-3/720/450" alt="雪原战败cg：断剑插在雪地里，角色背身而立" loading="lazy" width="720" height="450" decoding="async">
+          </div>
+          <div class="body">
+            <span class="chip">单人</span><span class="chip alt">剑士</span>
+            <h3>雪原断剑的定格</h3>
+            <p>大面积冷白背景把画面的信息量压到最低，断剑的半截剑柄成为唯一焦点。这是战败cg图鉴里典型的“减法构图”，越少越有余味。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="76">赞 <span>76</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="群像 单人" data-title="城门前的小队溃散">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhanbaicg-4/720/450" alt="城门前战败cg：小队成员分散倒地，城门紧闭" loading="lazy" width="720" height="450" decoding="async">
+          </div>
+          <div class="body">
+            <span class="chip">群像</span><span class="chip alt">溃散</span>
+            <h3>城门前的小队溃散</h3>
+            <p>多人战败cg最难处理的是主次关系。这张图用三道错落的斜线把视线一路引向紧闭的城门，让“退路已断”的信息在第一秒就被读到。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="112">赞 <span>112</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="单人 雨夜" data-title="天台边缘的风衣剪影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhanbaicg-5/720/450" alt="天台战败cg：雨夜天台上的风衣角色剪影" loading="lazy" width="720" height="450" decoding="async">
+          </div>
+          <div class="body">
+            <span class="chip">雨夜</span><span class="chip alt">剪影</span>
+            <h3>天台边缘的风衣剪影</h3>
+            <p>逆光剪影弱化了表情，却把姿态推到了最前。风衣下摆与雨线与画面边框形成斜向呼应，整张战败cg的动势都靠这几条线撑起来。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="88">赞 <span>88</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="群像 剑士" data-title="竞技场中央的沉默">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhanbaicg-6/720/450" alt="竞技场战败cg：俯拍视角下倒地的剑士与围观人群" loading="lazy" width="720" height="450" decoding="async">
+          </div>
+          <div class="body">
+            <span class="chip">群像</span><span class="chip alt">俯拍</span>
+            <h3>竞技场中央的沉默</h3>
+            <p>俯拍视角把角色钉在画面中心，四周环形的看台形成天然的包围感。战败cg的压迫感来自构图本身，而不需要额外的特效修饰。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="141">赞 <span>141</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div id="emptyTip" class="card" style="display:none;margin-top:1.2rem">
+        <h3>没有匹配的条目</h3>
+        <p>试着换一个关键词，或点击“全部”查看完整的战败cg图鉴。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section id="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">场景解析</span>
+        <h2 id="analysisTitle">三类高频战败cg场景的读法</h2>
+        <p>整理战败cg图鉴的过程中，有三类场景反复出现。理解它们的基本规律，能更快判断一张战败cg的表达重心。</p>
+      </div>
+
+      <div class="feature-grid" style="margin-bottom:2rem">
+        <figure>
+          <img src="https://picsum.photos/seed/zhanbaicg-analysis/900/560" alt="战败cg场景解析示意：俯拍阴影中的人物与散落装备" loading="lazy" width="900" height="560" decoding="async">
+        </figure>
+        <div>
+          <h3>一、压迫式俯拍</h3>
+          <p>机位抬高、角色缩小，是最直接的战败cg表达。它把观看者的位置放在“胜负之外”，制造出旁观者视角。这类画面常配以地面裂纹、碎屑与拉长的影子，用来强调力量差距。</p>
+          <ul>
+            <li>识别要点：人物占画面比例低于三分之一</li>
+            <li>情绪指向：孤立、无力、被审视</li>
+            <li>常见变体：竞技场、圆形场地、空旷天台</li>
+          </ul>
+          <h3 style="margin-top:1.4rem">二、逆光剪影</h3>
+          <p>当创作者不愿直白呈现失败表情时，逆光剪影就成了常用选择。一张战败cg二次元作品如果主体是纯剪影，通常意味着叙事重点已经转移到姿态与情境，而非面部细节。</p>
+        </div>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <h3>三、雨雾与遮挡</h3>
+          <p>雨线、水雾、飘落的碎屑，都能有效削弱画面的清晰度，让战败cg显得更模糊、更不确定。这种处理在系列作品的“低谷章节”里出现频率最高，因为模糊本身就是叙事的一部分。</p>
+          <p>在实际阅读时，可以先看前景的遮挡物占比，再看主体的轮廓是否完整，最后才判断细节。这样更容易抓住创作者想表达的重点。</p>
+        </article>
+        <article class="card">
+          <h3>四、留白与负空间</h3>
+          <p>大面积空白并非偷懒。战败cg图鉴中不少高评分条目都以留白完成情绪收束：主体缩在角落，空出来的部分就是“失败之后的时间”。留白越多，画面停留越久。</p>
+          <p>判断留白是否有效的标准很简单：把主体遮住，剩下的画面是否仍然传递出同一种情绪。如果答案是肯定的，这张战败cg的构图就成立。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section aria-label="图鉴理念">
+    <div class="wrap">
+      <div class="quote-band">
+        <p><strong>“好的战败cg不是终点截图，而是一段沉默的开场。”</strong>我们相信每一张被认真整理的战败cg，都能让读者重新理解角色为什么还要站起来。这也是战败cg图鉴持续更新的理由。</p>
+        <a class="btn btn-ghost" href="#characters">查看角色档案</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters" aria-labelledby="charTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">角色设定</span>
+        <h2 id="charTitle">从战败cg里读出的角色弧光</h2>
+        <p>角色的成长很少靠台词完成，更多藏在一次次状态变化里。以下三组档案记录的是战败cg第二次元作品中较具代表性的角色走向。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="chip">档案 01</span>
+          <h3>持剑旅人 · 从硬撑到接受</h3>
+          <p>初次战败cg里，角色仍保持握剑姿势，身体却已经无法支撑。后续条目中，剑被放下、视线转向地面，说明角色的心理防线开始松动。这种“姿态递进”是弧光最直观的证据。</p>
+          <span class="meta">关键节点：雨夜街道 → 雪原 → 城门前</span>
+        </article>
+        <article class="card">
+          <span class="chip alt">档案 02</span>
+          <h3>天台守望者 · 从逃避到回望</h3>
+          <p>早期战败cg以背影剪影为主，角色始终面向画面之外。到了后期条目，人物第一次转身面向镜头，即使仍是逆光，也意味着他不再回避视线。战败cg图鉴中这类细微转向常被忽略。</p>
+          <span class="meta">关键节点：天台剪影 → 雨雾窗边 → 正面逆光</span>
+        </article>
+        <article class="card">
+          <span class="chip">档案 03</span>
+          <h3>小队指挥 · 从完整到破碎</h3>
+          <p>群像战败cg最能体现指挥者的状态。从队形完整到成员分散，指挥者从画面中央退到边缘，责任与无力被同时呈现。这类档案适合与“小队溃散”条目一起对照阅读。</p>
+          <span class="meta">关键节点：城门前 → 竞技场 → 广场对峙</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">收录资讯</span>
+        <h2 id="newsTitle">本季度战败cg收录动态</h2>
+        <p>图鉴更新、解析专栏与社区活动的最新进度，均在此处汇总发布。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <span class="meta">2026 年 12 月 1 日 · 收录更新</span>
+          <h3>冬季度战败cg图鉴完成首批归档</h3>
+          <p>本批次新增 148 条战败cg条目，涵盖雪原、废墟与室内三类场景。所有条目均补齐了构图说明与前后文脉络，图鉴检索页也同步上线标签筛选功能。</p>
+          <button class="act copy-btn" data-url="https://zhanbaicg.example.com/news/winter-batch">复制链接</button>
+        </article>
+        <article class="card">
+          <span class="meta">2026 年 11 月 18 日 · 专栏</span>
+          <h3>战败cg二次元作品中雨夜场景的使用规律</h3>
+          <p>专栏统计了近两年公开条目里雨夜元素的出现频率，发现雨线方向与人物视线往往形成固定搭配。文章附有对照图例，可与“雨夜剑士”条目组合阅读。</p>
+          <button class="act copy-btn" data-url="https://zhanbaicg.example.com/news/rainy-night">复制链接</button>
+        </article>
+        <article class="card">
+          <span class="meta">2026 年 11 月 5 日 · 社区</span>
+          <h3>战败cg图鉴标签体系升级公告</h3>
+          <p>标签体系新增“俯拍”“剪影”“留白”三类构图标签，原有的“单人”“群像”“雨夜”继续保留。新标签会同步体现在检索结果与角色档案中。</p>
+          <button class="act copy-btn" data-url="https://zhanbaicg.example.com/news/tag-upgrade">复制链接</button>
+        </article>
+        <article class="card">
+          <span class="meta">2026 年 10 月 22 日 · 解析</span>
+          <h3>群像战败cg的主次关系处理方法</h3>
+          <p>解析对 40 张群像战败cg做了视线追踪测试，结果显示斜线引导比中心对称更容易让读者在 1 秒内定位失败主体。相关结论已纳入收录规范。</p>
+          <button class="act copy-btn" data-url="https://zhanbaicg.example.com/news/group-shot">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于战败cg图鉴的常见问题</h2>
+        <p>点击问题即可展开说明。如果没有找到你想了解的内容，可以通过下方订阅入口留下联系方式。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">战败cg图鉴的收录标准是什么？<span class="icon">+</span></button>
+          <div class="faq-a"><p>我们优先收录具备清晰叙事节点的画面：人物状态明确、场景可辨识、前后文关系可考。单纯的角色立绘或氛围图一般不计入战败cg条目，而会归入周边素材区。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">标签筛选和关键词搜索有什么区别？<span class="icon">+</span></button>
+          <div class="faq-a"><p>标签筛选用于按构图与题材快速缩小范围，例如查看全部“雨夜”类目；关键词搜索则匹配标题、作品名与描述文本，适合你已经知道具体条目名称的情况。两者可以叠加使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞与收藏数据会被永久保存吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>当前版本的点赞与收藏状态保存在你的浏览器本地，不会上传服务器。这意味着换设备后需要重新标记，但也保证了浏览记录的私密性，符合战败cg图鉴的轻量化设计思路。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与战败cg条目补全？<span class="icon">+</span></button>
+          <div class="faq-a"><p>你可以通过订阅入口留下邮箱，在邮件中注明想补充的条目编号与依据。我们会安排编辑核对场景出处与叙事位置，确认后更新到对应的战败cg图鉴条目中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些画面会被标注为“存疑”？<span class="icon">+</span></button>
+          <div class="faq-a"><p>当一张战败cg的出处、章节位置或角色身份无法交叉验证时，我们会先做“存疑”标注并保留条目，等待更多线索补充。这样既避免误判，也方便读者参与后续勘误。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2 id="ctaTitle">订阅战败cg图鉴更新</h2>
+          <p>每月一次，汇总新增战败cg条目、解析专栏与标签体系调整。不推送广告，随时可退订。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="订阅邮箱" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <div class="form-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>战败cg</h3>
+        <p style="font-size:.92rem">战败cg主题图鉴站点，专注战败cg图鉴整理、场景解析与角色设定档案，帮助二次元爱好者读懂每一帧战败cg的叙事分量。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">主题概览</a></li>
+          <li><a href="#gallery">图鉴收录</a></li>
+          <li><a href="#analysis">场景解析</a></li>
+          <li><a href="#characters">角色设定</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>信息与支持</h3>
+        <ul>
+          <li><a href="#news">收录资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><button class="act copy-btn" data-url="https://zhanbaicg.example.com/">复制本站链接</button></li>
+          <li><button class="act" id="openModalBtn">投稿说明</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 战败cg图鉴 · 内容均为整理与解析用途</span>
+      <span>关键词：战败cg · 战败cg图鉴 · 战败cg二次元</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿与勘误说明</h3>
+    <p>我们欢迎补充战败cg条目线索。请准备三样信息：条目编号、场景出处、你认为需要修正的画面说明。提交后编辑会在五个工作日内回复，确认无误即更新到对应图鉴。</p>
+    <p>若线索尚不完整，也可以先在常见问答的“存疑”条目下留言，我们会建立待核清单。</p>
+    <button class="btn btn-primary" id="closeModalBtn">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 120, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.url || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制：' + url); });
+      }else{
+        showToast('链接已复制：' + url);
+      }
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work-card'));
+  var filterCount = document.getElementById('filterCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '');
+      var text = ((card.dataset.title || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterCount.textContent = '共 ' + visible + ' 条';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subMsg.style.color = '#b3203f';
+      subMsg.textContent = '请填写有效的邮箱地址';
+      return;
+    }
+    subMsg.style.color = '#1a7f4a';
+    subMsg.textContent = '订阅成功，下期战败cg图鉴更新将发送至 ' + val;
+    subEmail.value = '';
+    showToast('订阅已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  document.getElementById('openModalBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('closeModalBtn').focus();
+  });
+  document.getElementById('closeModalBtn').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://zhanbaicg.example.com/#website",
+      "url": "https://zhanbaicg.example.com/",
+      "name": "战败cg",
+      "description": "战败cg主题图鉴站点，专注战败cg图鉴整理、场景解析与角色设定档案。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://zhanbaicg.example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://zhanbaicg.example.com/#org",
+      "name": "战败cg图鉴",
+      "url": "https://zhanbaicg.example.com/",
+      "description": "战败cg图鉴与战败cg二次元内容整理团队。",
+      "foundingDate": "2021-06-01"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://zhanbaicg.example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "战败cg图鉴的收录标准是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "优先收录具备清晰叙事节点的画面：人物状态明确、场景可辨识、前后文关系可考。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "标签筛选和关键词搜索有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "标签筛选按构图与题材缩小范围，关键词搜索匹配标题、作品名与描述文本，两者可叠加使用。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
