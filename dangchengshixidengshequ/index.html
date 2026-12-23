@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>社区24小时不打烊_全天候社区服务站点_夜间社区便民生活圈</title>
+<meta name="description" content="社区24小时不打烊的便民服务站，提供夜间值守、代收发快递、应急工具借用、自习与共享办公等全天候社区服务，让深夜回家也有灯光与帮手。">
+<meta name="keywords" content="社区24小时不打烊,社区服务站,夜间便民服务,全天候社区服务,24小时自助服务点">
+<meta name="theme-color" content="#12564c">
+<link rel="canonical" href="https://www.24h-budayang.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "社区24小时不打烊",
+  "url": "https://www.24h-budayang.cn/",
+  "description": "社区24小时不打烊便民服务站，提供全天候值守、快递代收、应急工具、共享自习与夜间社区服务。",
+  "foundingDate": "2019",
+  "areaServed": "全国城市社区",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "杭州市",
+    "addressRegion": "浙江省",
+    "streetAddress": "文一西路 128 号社区服务综合体一层"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-024-2365",
+    "contactType": "客户服务",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#12564c;
+  --brand-2:#1a7a6b;
+  --brand-light:#e3f2ee;
+  --accent:#e0823a;
+  --accent-soft:#fdf1e6;
+  --ink:#1c2b28;
+  --ink-soft:#4b5c58;
+  --line:#d7e3df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(18,86,76,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6rem}
+.container{width:min(1180px,92%);margin:0 auto}
+section{padding:4rem 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-2);
+  background:var(--brand-light);padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-title{font-size:clamp(1.5rem,3vw,2.1rem)}
+.section-lead{color:var(--ink-soft);max-width:62ch;margin:0 0 2.2rem}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;
+  color:var(--brand);letter-spacing:.02em;
+}
+.logo .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#35d1a8,var(--brand));
+  box-shadow:0 0 0 4px var(--brand-light);
+}
+.nav-links{display:flex;gap:1.4rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{font-size:.94rem;color:var(--ink-soft);padding:.35rem .1rem;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;outline:none}
+.nav-links a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.4rem 5%;
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{width:100%;border-bottom:1px dashed var(--line)}
+  .nav-links li:last-child{border-bottom:0}
+  .nav-links a{display:block;padding:.85rem .2rem;border-bottom:0}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0e4a42 0%,#12564c 45%,#1f7d6d 100%);
+  color:#eaf7f3;padding:5.5rem 0 4.5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(224,130,58,.35),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(90,220,190,.25),transparent 46%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:.01em}
+.hero h1 span{color:#8ff0d4}
+.hero p.lead{font-size:1.05rem;color:#c6e6de;max-width:46ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 2rem}
+.badge{
+  font-size:.82rem;padding:.34rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);color:#dcf4ee;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;cursor:pointer;border:1.5px solid transparent;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#3a1f08}
+.btn-primary:hover{background:#f0954f;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,130,58,.32)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#eaf7f3}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #ffd7ad;outline-offset:3px}
+.hero-visual{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 26px 60px rgba(0,0,0,.32);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{
+  display:flex;justify-content:space-between;gap:1rem;
+  background:rgba(9,44,39,.85);padding:.7rem 1rem;font-size:.82rem;color:#a9d8ce;
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero{padding:3.6rem 0 3rem}
+}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:-2.6rem;position:relative;z-index:2;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;box-shadow:var(--shadow);text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.35rem,2.6vw,1.8rem);color:var(--brand);letter-spacing:.01em}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr);margin-top:-1.6rem}}
+
+/* cards / services */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(18,86,76,.13);border-color:#b7d8d1}
+.card h3{font-size:1.08rem;color:var(--brand)}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:.2rem 0 1rem}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.15rem;margin-bottom:.9rem;
+}
+.card .meta{margin-top:auto;font-size:.82rem;color:var(--accent);font-weight:600}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);background:var(--card)}
+.no-result.show{display:block}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--line))}
+.timeline li{position:relative;padding:0 0 1.5rem .8rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.4rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand-2);
+}
+.timeline time{font-weight:700;color:var(--brand);font-family:"SFMono-Regular",Consolas,monospace}
+.timeline p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+@media (max-width:880px){.split{grid-template-columns:1fr;gap:1.6rem}}
+
+/* list */
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:20px;height:20px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand);font-size:.72rem;
+  display:grid;place-items:center;font-weight:700;margin-top:.3rem;
+}
+
+/* articles */
+.article-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
+}
+.article:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,86,76,.12)}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.article-body h3{font-size:1.02rem}
+.article-body p{font-size:.9rem;color:var(--ink-soft);margin:.3rem 0 1rem}
+.tag{
+  align-self:flex-start;font-size:.74rem;color:var(--brand-2);background:var(--brand-light);
+  padding:.16rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;align-items:center}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  color:var(--ink-soft);font-size:.82rem;padding:.32rem .72rem;border-radius:999px;cursor:pointer;
+  transition:all .2s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act.liked{background:var(--accent-soft);border-color:#f2c49b;color:#a2540e}
+.act.saved{background:var(--brand-light);border-color:#a9d8ce;color:var(--brand)}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;transition:border-color .2s ease;
+}
+details[open]{border-color:#a9d8ce;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.9rem 0;font-weight:600;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* contact */
+.contact{
+  background:linear-gradient(140deg,#12564c,#1b7f6e);
+  border-radius:24px;color:#eaf7f3;padding:2.8rem 2.4rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;
+}
+.contact h2{color:#fff}
+.contact p{color:#c6e6de;font-size:.95rem}
+.contact dl{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem;font-size:.92rem;margin:1rem 0 0}
+.contact dt{color:#8ff0d4;font-weight:600}
+.contact dd{margin:0;color:#dff3ee}
+.mini-form{display:grid;gap:.7rem}
+.mini-form label{font-size:.85rem;color:#c6e6de}
+.mini-form input,.mini-form select{
+  width:100%;padding:.65rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.92rem;
+}
+.mini-form input::placeholder{color:#a9d8ce}
+.mini-form input:focus,.mini-form select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.mini-form option{color:var(--ink)}
+.form-note{font-size:.82rem;color:#a9d8ce;min-height:1.2em}
+@media (max-width:880px){.contact{grid-template-columns:1fr;padding:2rem 1.4rem}}
+
+/* footer */
+footer{background:#0e3a34;color:#a9cdc5;padding:3rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#eaf7f3;font-size:.98rem;margin-bottom:.8rem}
+footer a{color:#a9cdc5;font-size:.9rem}
+footer a:hover{color:#8ff0d4}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:7.5rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+  box-shadow:0 12px 28px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;
+  background:rgba(9,32,28,.55);padding:1.2rem;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:var(--card);border-radius:18px;padding:1.8rem;max-width:460px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal-box h3{color:var(--brand);margin-bottom:.4rem}
+.modal-box p{font-size:.92rem;color:var(--ink-soft)}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.2rem;
+  color:var(--ink-soft);cursor:pointer;line-height:1;
+}
+.modal-close:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>社区24小时不打烊</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">全天候服务</a></li>
+        <li><a href="#rhythm">昼夜时刻</a></li>
+        <li><a href="#scenes">使用场景</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">全天候 · 不打烊</span>
+        <h1>当城市熄灯，<span>社区24小时不打烊</span>仍为你亮着</h1>
+        <p class="lead">一座社区服务站，从清晨五点开到次日凌晨，值守、代收、应急、自习、工具借用全部在线。社区24小时不打烊不是一句口号，而是每一盏深夜还亮着的灯，和每一位仍然在岗的人。</p>
+        <div class="hero-badges">
+          <span class="badge">全年 365 天值守</span>
+          <span class="badge">15 分钟响应</span>
+          <span class="badge">夜间应急工具免费借用</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#services">查看全部服务</a>
+          <a class="btn btn-ghost" href="#join">预约到店</a>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=70" alt="夜晚社区街道灯光与便利店，社区24小时不打烊服务站仍亮灯营业" width="1200" height="900" loading="eager">
+        <figcaption class="hero-caption"><span>夜间值守 · 社区街区</span><span>23:40 · 灯还亮着</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>365</b><span>天全年无休</span></div>
+      <div class="stat" role="listitem"><b>24h</b><span>连续开放时长</span></div>
+      <div class="stat" role="listitem"><b>86</b><span>个落地服务站点</span></div>
+      <div class="stat" role="listitem"><b>12.6万</b><span>次年度服务人次</span></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="container">
+      <span class="eyebrow">服务矩阵</span>
+      <h2 class="section-title">社区24小时不打烊，究竟能为你做什么</h2>
+      <p class="section-lead">我们把一个社区里最琐碎、最容易“卡住”的需求，收拢到同一间灯常亮的屋子里。以下六类服务覆盖全天候时段，夜里也一样有人回答、有人处理。</p>
+
+      <div class="filter-bar" role="group" aria-label="服务类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="night">夜间</button>
+        <button class="chip" data-filter="daily">日常</button>
+        <button class="chip" data-filter="study">学习</button>
+        <button class="chip" data-filter="help">应急</button>
+      </div>
+
+      <div class="grid-3" id="serviceGrid">
+        <article class="card" data-cat="night">
+          <div class="icon" aria-hidden="true">☾</div>
+          <h3>夜间值守与求助</h3>
+          <p>凌晨到清晨时段保持双人值班，处理门禁困住、老人起夜跌倒、独居情况确认、噪声投诉转接等突发事项，站内备有应急照明、医药箱与轮椅。</p>
+          <span class="meta">22:00 — 06:00</span>
+        </article>
+        <article class="card" data-cat="daily">
+          <div class="icon" aria-hidden="true">▤</div>
+          <h3>全时段快递与物品代收</h3>
+          <p>白天上班不在家，夜里下班晚怎么办？站点的智能柜与人工值守无缝衔接，快递、生鲜、门店自提件均可存放，凭码随时取件，最长免费保管 72 小时。</p>
+          <span class="meta">00:00 — 24:00</span>
+        </article>
+        <article class="card" data-cat="study">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>深夜自习与共享办公</h3>
+          <p>32 个自习位、4 个双人讨论舱和 6 个独立工位，配稳定插座与静音空调。加班的自由职业者、备考学生、跨时区远程员工，都能在这里安稳完成手头的事。</p>
+          <span class="meta">06:00 — 24:00</span>
+        </article>
+        <article class="card" data-cat="help">
+          <div class="icon" aria-hidden="true">⚒</div>
+          <h3>应急工具借用与维修转介</h3>
+          <p>电钻、梯子、疏通器、搬运板车、雨具、充电宝均可凭社区卡免费借用。现场解决不了的问题，由值班人员直接对接签约维修师傅，夜里也能预约上门。</p>
+          <span class="meta">即时可借</span>
+        </article>
+        <article class="card" data-cat="daily night">
+          <div class="icon" aria-hidden="true">☕</div>
+          <h3>夜间补给与轻食吧台</h3>
+          <p>热饮、粥品、三明治与包装糕点按点更新，价格与周边商超持平。轮班护士、夜班司机、赶稿族在下班路上有个落脚处，不必空着肚子回家。</p>
+          <span class="meta">热饮 21:00 后供应</span>
+        </article>
+        <article class="card" data-cat="help study">
+          <div class="icon" aria-hidden="true">⌂</div>
+          <h3>宠物与老人临时照看</h3>
+          <p>遇到临时出差、夜间就医需要陪护时，可登记预约短时照看。全程留痕、可连线查看，服务时长按半小时起算，社区内步行十分钟即可送达。</p>
+          <span class="meta">需提前 2 小时预约</span>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">当前筛选下暂无对应服务，试试切换到“全部”查看完整清单。</p>
+    </div>
+  </section>
+
+  <section id="rhythm" style="background:#eef7f4">
+    <div class="container">
+      <span class="eyebrow">一天的时间线</span>
+      <h2 class="section-title">从第一班公交到最后一班地铁，灯一直开着</h2>
+      <p class="section-lead">社区24小时不打烊的价值，在于它贴合真实的生活节奏，而不是照搬白天的排班表。这条时间线，是我们每个站点的实际运营节拍。</p>
+
+      <div class="split">
+        <div>
+          <ol class="timeline">
+            <li><time>05:00</time><p>早班人员到岗，完成设备点检、热饮水更换与快递柜补位，开门迎接第一批赶早班的人。</p></li>
+            <li><time>08:30</time><p>日间客流转入高峰，快递代收与工具借用同步开放，社区志愿者进场协助分拣。</p></li>
+            <li><time>14:00</time><p>自习区与共享办公位进入满员时段，静音管理启动，讨论舱按预约制使用。</p></li>
+            <li><time>19:30</time><p>晚班交接完成，轻食吧台加练出品，宠物与老人短时照看预约集中处理。</p></li>
+            <li><time>23:00</time><p>城市逐渐安静，夜间值守组接管全部通道，双人双岗巡查，应急物资转至随手可取位置。</p></li>
+            <li><time>02:00</time><p>凌晨应急响应时段。灯光调低但不断电，求助按钮与坐席电话保持畅通。</p></li>
+          </ol>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=70" alt="社区服务站内工作人员在夜间值守台前接待居民，体现社区24小时不打烊的值班场景" width="1000" height="750" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <span class="eyebrow">真实使用场景</span>
+      <h2 class="section-title">谁在深夜推门进来</h2>
+      <p class="section-lead">社区24小时不打烊的使用者，从来不是同一类人。轮班工作者、备考学生、独居老人、带娃的年轻父母，各自有不同的时间难题，也都在这间屋子里找到了解法。</p>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>夜班护士的三点钟</h3>
+          <p>下班已是凌晨两点，回家路上顺手取了白天送达的包裹，又借走一台电钻，第二天休班时给阳台装好了置物架。对她来说，社区24小时不打烊意味着“不必把自己的时间强行对齐到营业时间”。</p>
+        </article>
+        <article class="card">
+          <h3>独居老人的安心按钮</h3>
+          <p>床头与门边的求助按钮直连站点值守台，按下后三十秒内有人应答、十五分钟内有人上门。社区网格员每日两次电话确认，夜间异常未响应的记录会直接推送到家属手机。</p>
+        </article>
+        <article class="card">
+          <h3>备考夜的固定座位</h3>
+          <p>考研最后两个月，一位学生几乎每晚在窗边第三个座位坐到打烊。她说家里的灯太暗、合租的客厅太吵，而这里有稳定的插座、不催人的安静，以及一张不会在十点被收走的桌子。</p>
+        </article>
+        <article class="card">
+          <h3>带娃父母的临时缓冲</h3>
+          <p>孩子半夜发烧、需要临时买退热贴，家里没人帮忙看着婴儿车。站点提供了带轮平车与母婴用品应急包，值班人员还能帮忙照看十分钟，让家长从容地处理下一步。</p>
+        </article>
+        <article class="card">
+          <h3>自由职业者的第二张桌子</h3>
+          <p>跨时区远程合作，意味着上午开会、深夜交付。共享办公位按小时计费，Wi-Fi 与打印设备常开，凌晨把文件送达后，走回住处只需八分钟。</p>
+        </article>
+        <article class="card">
+          <h3>夜班司机的热水与歇脚处</h3>
+          <p>跑完最后一趟网约车，进来接一杯热水、充一会儿电、把车窗上的雨刮片换掉。站点的停车位夜间免费开放，是不少夜间从业者默认的“补给点”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" style="background:#eef7f4">
+    <div class="container">
+      <span class="eyebrow">社区动态</span>
+      <h2 class="section-title">社区24小时不打烊的近期消息</h2>
+      <p class="section-lead">站点扩容、服务升级、夜间专项活动与居民反馈，都汇总在这里。你可以点赞、收藏感兴趣的内容，或复制链接分享给邻居。</p>
+
+      <div class="article-list">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="社区24小时不打烊新增的夜间自习区，整齐排列的座位与台灯" width="900" height="506" loading="lazy">
+          <div class="article-body">
+            <span class="tag">站点升级</span>
+            <h3>西区站点增设 18 个深夜自习位</h3>
+            <p>本轮改造把原本闲置的二层储物间改为静音自习区，新增独立阅读灯与插座位，凌晨时段仅开放靠窗一侧，减少灯光干扰。</p>
+            <div class="actions">
+              <button class="act" data-like><span aria-hidden="true">♡</span> 点赞 <b class="n">128</b></button>
+              <button class="act" data-save><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1532375810709-75b1da00537c?auto=format&fit=crop&w=900&q=70" alt="夜间社区值班人员在服务台接听居民求助电话，支持社区24小时不打烊响应" width="900" height="506" loading="lazy">
+          <div class="article-body">
+            <span class="tag">夜间响应</span>
+            <h3>应急响应平均时长压缩至 11 分钟</h3>
+            <p>通过把夜间驻点从两处合并为一处主站加两辆巡动车，覆盖半径反而缩短。上月统计的应急救援平均到场时间，较上一季度下降 4 分钟。</p>
+            <div class="actions">
+              <button class="act" data-like><span aria-hidden="true">♡</span> 点赞 <b class="n">96</b></button>
+              <button class="act" data-save><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=70" alt="社区24小时不打烊夜间轻食吧台供应的热饮与包装糕点" width="900" height="506" loading="lazy">
+          <div class="article-body">
+            <span class="tag">服务扩展</span>
+            <h3>夜间轻食吧台上新五款热食</h3>
+            <p>新增两款粥品、两款热饮与一款可微波三明治。价格公开贴在吧台上，夜间不加价；自带饭盒的居民可以使用站内微波炉，每次免费加热三分钟。</p>
+            <div class="actions">
+              <button class="act" data-like><span aria-hidden="true">♡</span> 点赞 <b class="n">74</b></button>
+              <button class="act" data-save><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="act" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="standards">
+    <div class="container">
+      <span class="eyebrow">运营标准</span>
+      <h2 class="section-title">让“不打烊”变得可信的六条硬约束</h2>
+      <p class="section-lead">全天候运营最怕的是口号先行、执行打折。我们把可靠性写进站点标准里，接受居民随时监督。</p>
+      <div class="split">
+        <div>
+          <ul class="checklist">
+            <li>夜间必须双人在岗，任何时段不得出现空岗或锁门无人值守。</li>
+            <li>求助按钮与值班电话 30 秒内应答，超时自动升级至区域调度中心。</li>
+            <li>应急工具清单每月盘点一次，缺失的 48 小时内补齐。</li>
+            <li>快件保管全程留痕，取件码一次性有效，超期件按日提醒。</li>
+            <li>自习区静音管理由值班人员每两小时巡查一次并记录。</li>
+            <li>居民反馈 24 小时内回复，整改结果在站内公告板公示七天。</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=70" alt="社区24小时不打烊服务站的公示墙与检查记录表，展示运营标准与值守排班" width="1000" height="667" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#eef7f4">
+    <div class="container">
+      <span class="eyebrow">常见问题</span>
+      <h2 class="section-title">关于社区24小时不打烊，居民最常问的事</h2>
+      <p class="section-lead">以下是站点柜台与实际来电中反复出现的问题，点击标题即可展开查看。</p>
+      <div class="faq">
+        <details>
+          <summary>真的全天都有人吗？万一深夜没人怎么办？</summary>
+          <p>夜间 22:00 至次日 06:00 为双人值守时段，站内实行进出登记与定时巡查。若遇到突发情况，门边的求助按钮会直接呼叫值班台；如果现场无人应答，系统会自动转接区域调度中心并同步通知当班负责人，不会出现长时间无人处理的情况。</p>
+        </details>
+        <details>
+          <summary>代收快递最长可以放多久，会不会收费？</summary>
+          <p>普通快件与生鲜件免费保管 72 小时，超期后每日收取少量保管费用，并在取件前通过短信与站内广播双重提醒。生鲜与冷藏类物品会在 24 小时后单独转入冷藏柜，避免变质。大件家具与需要安装的货物建议提前电话沟通，站点可安排临时堆放区。</p>
+        </details>
+        <details>
+          <summary>夜间借用工具需要什么条件？</summary>
+          <p>持有本站社区卡或完成实名登记即可借用，单次最长借用 12 小时，无需押金。电钻、梯子、疏通器等器械归还时请保持清洁并清点配件。若工具在夜间使用时出现故障，可直接改用站内备用件，不必等到第二天。</p>
+        </details>
+        <details>
+          <summary>自习区夜里会不会很吵，能不能占座？</summary>
+          <p>静音区禁止交谈与外放，通话请前往走廊。座位不支持全天占座，离开超过 90 分钟视为空位释放，桌面会放置临时提示条。讨论舱按预约制使用，单次最长两小时，超时可续约一次。</p>
+        </details>
+        <details>
+          <summary>宠物与老人短时照看的费用和安全如何保障？</summary>
+          <p>照看服务按半小时计费，起订一小时。所有服务人员均完成基础照护培训，照看期间所在区域配可连线查看的摄像头，家属可随时点开确认。宠物需提供疫苗记录，老人照看需登记健康与用药信息，并由家属确认交接。</p>
+        </details>
+        <details>
+          <summary>如果我是新居民，怎么知道附近有没有站点？</summary>
+          <p>在页面上方填写所在小区名称与联系方式提交预约，客服会在当日回电告知最近的站点位置、开放时段与夜间入口。也可以直接前往社区服务中心一层前台查询，现场会提供一张标注了各功能区位置的站点导览图。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="contact">
+        <div>
+          <h2 class="section-title">把你的时间交给我们，把方便留给社区</h2>
+          <p>无论你是想找一个深夜还亮着灯的地方，还是愿意成为那盏灯的一部分——站点值守、夜间巡视、自习区秩序维护、应急工具盘点，都需要愿意在特殊时段留下的伙伴。</p>
+          <dl>
+            <dt>服务热线</dt><dd>400-024-2365（24 小时）</dd>
+            <dt>主站地址</dt><dd>文一西路 128 号社区服务综合体一层</dd>
+            <dt>夜间入口</dt><dd>主站东侧 24 小时通道，亮灯处即为入口</dd>
+            <dt>招募岗位</dt><dd>夜间值守、社区运维、自习区管理、急救志愿</dd>
+          </dl>
+        </div>
+        <form class="mini-form" id="joinForm" novalidate>
+          <div>
+            <label for="area">所在小区 / 街道</label>
+            <input id="area" name="area" type="text" placeholder="例如：西溪街道幸福里小区" required>
+          </div>
+          <div>
+            <label for="phone">联系方式</label>
+            <input id="phone" name="phone" type="tel" placeholder="用于回电确认站点与时段" required>
+          </div>
+          <div>
+            <label for="intent">我想</label>
+            <select id="intent" name="intent">
+              <option value="use">了解并使用社区24小时不打烊服务</option>
+              <option value="night">报名夜间值守岗位</option>
+              <option value="report">反馈问题或提出建议</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit">提交预约</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>社区24小时不打烊</h3>
+        <p style="font-size:.9rem;max-width:32ch">以全天候值守与便民服务为核心，做城市里那盏不会熄灭的社区灯。社区24小时不打烊，让每一个晚归的夜都有落脚的地方。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#services">全天候服务</a></li>
+          <li><a href="#rhythm">昼夜时刻</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+          <li><a href="#standards">运营标准</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>居民支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">预约到店</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#join">岗位招募</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="tel:4000242365">400-024-2365</a></li>
+          <li><a href="mailto:hello@24h-budayang.cn">hello@24h-budayang.cn</a></li>
+          <li>文一西路 128 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 社区24小时不打烊 · 全天候社区服务站点</span>
+      <span>夜间值守不停，灯也一直亮着</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">收藏成功</h3>
+    <p id="modalText">已把这条社区24小时不打烊动态加入你的收藏夹，下次进入页面仍可在此找到。</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 服务筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#serviceGrid .card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var cats = (card.dataset.cat || '').split(' ');
+        var show = (f === 'all') || cats.indexOf(f) > -1;
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      noResult.classList.toggle('show', visible === 0);
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 弹窗
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  // 点赞 / 收藏 / 复制
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      var cur = parseInt(n.textContent, 10);
+      n.textContent = liked ? cur + 1 : cur - 1;
+      btn.querySelector('span').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '感谢你的点赞，这条动态已被标记' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('span').textContent = saved ? '★' : '☆';
+      showToast(saved ? '已加入收藏，稍后可在收藏夹查看' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可以分享给邻居了');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  // 预约表单
+  var form = document.getElementById('joinForm');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var area = document.getElementById('area').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(area.length < 2){
+      note.textContent = '请填写所在小区或街道名称，便于我们安排最近站点。';
+      note.style.color = '#ffd7ad';
+      return;
+    }
+    if(!/^[0-9+\-\s]{7,20}$/.test(phone)){
+      note.textContent = '请填写有效的联系方式，方便客服回电确认。';
+      note.style.color = '#ffd7ad';
+      return;
+    }
+    note.textContent = '已收到你的登记，客服将在当日 21:00 前回电确认站点与到店时段。';
+    note.style.color = '#8ff0d4';
+    openModal('预约已提交', '我们会根据「' + area + '」为你匹配最近的社区24小时不打烊站点，请留意来电。');
+    form.reset();
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
